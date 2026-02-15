@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fresh Fish Delivery</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f9ff;
+    margin:0;
+}
+
+/* HEADER */
+header{
+    background:#0077cc;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* NAV */
+nav{
+    background:#005fa3;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+    padding:30px;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 5px gray;
+    text-align:center;
+}
+
+/* ORDER FORM */
+form{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 5px gray;
+}
+
+input,select,textarea,button{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+button{
+    background:#0077cc;
+    color:white;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+/* FOOTER */
+footer{
+    background:#003d66;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🐟 Fresh Fish Market & Delivery</h1>
+<p>Quality Fish • Fast Delivery • Trusted Riders</p>
+</header>
+
+<nav>
+<a href="#products">Products</a>
+<a href="#order">Order</a>
+<a href="#payment">Payment</a>
+<a href="#delivery">Delivery</a>
+<a href="#ceo">CEO</a>
+</nav>
+
+<!-- PRODUCTS -->
+<section id="products">
+<h2>Our Fish Products</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Tuna Fish</h3>
+<p>Price: KES 1250 per kg</p>
+<p>Preparation: 25 minutes</p>
+</div>
+
+
+<div class="card">
+ <h3>salmon fish</h3>
+ <p>price:KES:4,500 per kg</p>
+ <p> preparation:25 minutes</p>
+ 
+ <div class="card">
+ <h3>Mudfish</h3>
+ <p>price:Kes450 per kg</p>
+ <p>preparation:30 minutes</p>
+
+ <div class="card">
+ <h3>Omena {small fish}</h3>
+ <p>price:KES:300 per kg</p>
+ <p>preparation:30 minutes</p>   
+ 
+ 
+<div class="card">
+<h3>Tilapia</h3>
+<p>Price: KES 450 per kg</p>
+<p>Preparation: 20 minutes</p>
+</div>
+
+<div class="card">
+<h3>Kingfish</h3>
+<p>Price: KES 700 per kg</p>
+<p>Preparation: 30 minutes</p>
+
+
+</div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+<h2>Place Your Order</h2>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" required>
+
+<label>Phone Number</label>
+<input type="tel" required>
+
+<label>Select Fish</label>
+<select required>
+<option value="">Choose Fish</option>
+<option>Tuna</option>
+<option>Tilapia</option>
+<option>salmon fish</option>
+<option>mudfish</option>
+<option>omena</option>
+<option>Kingfish</option>
+</select>
+
+<label>Quantity (Kg)</label>
+<input type="number" min="1" required>
+
+<label>Delivery Location</label>
+<input type="text" required>
+
+<label>Additional Notes</label>
+<textarea rows="3"></textarea>
+
+<button type="submit">Submit Order</button>
+
+</form>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment">
+<h2>Payment Methods</h2>
+
+<div class="card">
+
+<h3>📱 M-Pesa Paybill</h3>
+
+<p><strong>Paybill Number:</strong> 247247</p>
+<p><strong>Account Number:</strong> 0701770660</p>
+
+<p>After payment, send confirmation via phone.</p>
+
+</div>
+</section>
+
+<!-- DELIVERY -->
+<section id="delivery">
+<h2>Rider Delivery System</h2>
+
+<div class="card">
+
+<p>🚴 We use trained and verified riders for fast delivery.</p>
+
+<p>📦 Orders are delivered within 30–60 minutes.</p>
+
+<p>📍 Service available within town and nearby areas.</p>
+
+<p>💼 Riders are registered and monitored for safety.</p>
+
+</div>
+</section>
+
+<!-- CEO -->
+<section id="ceo">
+<h2>Our Leadership</h2>
+<div class="card"
+<h3
+
+<h3>DAVID MBAI</h3>
+<p><strong>Chief Executive Officer (CEO)</strong></p>
+
+<p>
+David Mbai is dedicated to providing quality seafood,
+reliable delivery, and excellent customer service.
+</p>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>© 2026 Fresh Fish Market</p>
+<p>Call / WhatsApp: 0701770660</p>
+
+</footer>
+
+</body>
+</html>
